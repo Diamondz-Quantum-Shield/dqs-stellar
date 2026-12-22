@@ -199,9 +199,11 @@ fn a_signature_without_the_dqs_context_is_refused() {
 }
 
 #[test]
-fn signatures_for_another_authorization_are_refused() {
+fn an_ml_dsa_signature_for_another_authorization_is_refused() {
     let f = setup();
-    let other = f.digest(NONCE + 1); // a different nonce: what an old signature would carry
-    f.authorize(map![&f.e, (f.ed_signer.clone(), f.ed_sig(&other)), (f.pq_signer.clone(), f.pq_sig(&other))]);
+    let d = f.digest(NONCE);
+    let other = f.digest(NONCE + 1); // a different nonce: what an old DQS signature would carry
+    // The Ed25519 half is valid for this authorization, so only the DQS verifier can refuse it.
+    f.authorize(map![&f.e, (f.ed_signer.clone(), f.ed_sig(&d)), (f.pq_signer.clone(), f.pq_sig(&other))]);
     assert!(!f.ping());
 }

@@ -1,0 +1,41 @@
+{
+  "network": "testnet",
+  "deployedAt": "2026-12-22T19:11:39.893Z",
+  "explorer": "https://stellar.expert/explorer/testnet",
+  "dqsVerifier": "CDMKH63BD5OBLT2LBX5VTQWKS73QNLP6YY6DOTS54TI52LZ3RKGRMTIP",
+  "ed25519Verifier": "CA57Q6FULO24WDAZKLWC46WNRW5TKL26MC4773YL2WWDRTOURCUPK7RN",
+  "account": "CD3WADYSEUV2GL3F6K7GFZK5UPRI2DBOIDHULJKZJZC5F2OQHLU5BXW7",
+  "accountWasmHash": "c514d35ea67eaea9bfc1fb3327854c0c06111bc1ddebd4fe217c504c1004b9e1",
+  "nativeAsset": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "edSigner": "GACDOPP3XVVVJZHAKX3EPVVO7QZS62OJ7BN7MJUIEWNPCJG6NGX2E262",
+  "mlDsaPublicKeySha256": "aef2ac931db51e125bb62c48c075d30bd241644285aa54216a5d2382fdca9117",
+  "context": "dqs/stellar/v1",
+  "attempts": {
+    "Ed25519 signature only": {
+      "result": "refused in simulation",
+      "error": "Error(Auth, InvalidAction)"
+    },
+    "ML-DSA-44 signature only": {
+      "result": "refused in simulation",
+      "error": "Error(Auth, InvalidAction)"
+    },
+    "Ed25519 + another ML-DSA-44 key": {
+      "result": "refused in simulation",
+      "error": "Error(Auth, InvalidAction)"
+    },
+    "Ed25519 + ML-DSA-44 without the DQS context": {
+      "result": "refused in simulation",
+      "error": "Error(Auth, InvalidAction)"
+    },
+    "Ed25519 + ML-DSA-44 (both)": {
+      "result": "accepted in simulation",
+      "cpuInstructions": 4952070
+    }
+  },
+  "transfer": {
+    "hash": "c8989832b800e9dfd931fe972e06e0040db8546f23bf0bd39d0183dc72de30fa",
+    "status": "SUCCESS",
+    "ledger": 6388641,
+    "fromLedger": 6388640
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "dqs-stellar-tools",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@noble/post-quantum": "0.7.1",
+    "@stellar/stellar-sdk": "17.5.0"
+  }
+}

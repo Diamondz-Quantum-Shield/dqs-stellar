@@ -2,3 +2,5 @@ target/
 test_snapshots/
 .env
 *.key
+node_modules/
+deployments/.partial.json
