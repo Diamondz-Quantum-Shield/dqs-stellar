@@ -1,0 +1,23 @@
+# Diamondz Quantum Shield on Stellar: a post-quantum (ML-DSA-44) signer for OpenZeppelin smart accounts.
+[workspace]
+resolver = "2"
+members = ["contracts/*"]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+authors = ["Diamondz Shadow"]
+
+[workspace.dependencies]
+soroban-sdk = "30.0.0"
+
+[profile.release]
+opt-level = "z"
+overflow-checks = true
+debug = 0
+strip = "symbols"
+debug-assertions = false
+panic = "abort"
+codegen-units = 1
+lto = true
