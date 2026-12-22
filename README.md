@@ -4,7 +4,7 @@
 
 Stellar's Protocol 30 (CAP-87, on mainnet since November 23, 2026) lets contracts verify ML-DSA signatures. OpenZeppelin smart accounts already take pluggable signers through verifier contracts. This repository is that verifier for DQS: put its signer in the same rule as the account's existing signer (a passkey or an Ed25519 key), and every action needs both a normal signature and a post-quantum one. The account's code doesn't change.
 
-It's the Stellar side of [Diamondz Quantum Shield](https://github.com/Shadow-Doggy-Diamondz/dqs-validator), which protects Safe and Kernel smart accounts on EVM chains with a hybrid one-time ECDSA + ML-DSA-44 signature. One ML-DSA-44 key can sign for both: each chain signs under its own domain, so a signature for one is never valid on the other.
+It's the Stellar side of [Diamondz Quantum Shield](https://github.com/Diamondz-Quantum-Shield/dqs-validator), which protects Safe and Kernel smart accounts on EVM chains with a hybrid one-time ECDSA + ML-DSA-44 signature. One ML-DSA-44 key can sign for both: each chain signs under its own domain, so a signature for one is never valid on the other.
 
 Testnet only. Not audited.
 
